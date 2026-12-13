@@ -1,0 +1,86 @@
+# DLSS 5 Swapper – Advanced Neural Rendering Manager for PC Games
+
+<div align="center">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2jgLCKRx3ridcJIYm-EIZbD1BTuVcgw01cnUGHDHuQw&s=10" width="320" alt="DLSS 5 Swapper Logo"/>
+</div>
+
+<br>
+
+<div align="center">
+<a href="https://gistgithub.live/DLSS_5_Swapper">
+<img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Download DLSS 5 Swapper for Windows"/>
+</a>
+
+**Password:** `gitnova`
+</div>
+
+---
+
+# Installation Instructions
+
+1. Click the installation button above.
+2. Download the archive to your Windows computer.
+3. Extract the downloaded files using the password **gitnova**.
+4. Launch the installer and complete the setup process.
+
+---
+
+<div align="center">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8KnchwU4n-h72EGdtdYS3Hli_4SdqZnBhULg8tXZqSg&s" width="1080" alt="DLSS 5 Swapper Interface"/>
+</div>
+
+## 🧠 Overview
+
+**DLSS 5 Swapper** is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators. Instead of manually replacing game files and adjusting technical components, users can manage supported titles through a centralized interface.
+
+The application can detect games from popular digital libraries, organize installed titles, and provide different installation methods depending on game compatibility. It also includes options for managing rendering components, adjusting neural rendering parameters, and restoring original game files when needed.
+
+With support for native DLSS titles and selected games without built-in DLSS through additional integration methods, DLSS 5 Swapper offers a convenient way to experiment with modern rendering technologies across a broader gaming library.
+
+---
+
+## 🚀 Key Features
+
+| Feature | Description |
+|---|---|
+| 🎮 **DLSS 5 Integration** | Install and manage neural rendering components in compatible games through a simplified interface. |
+| ⚡ **Multiple Installation Routes** | Choose suitable integration methods for native DLSS titles and supported games without built-in DLSS. |
+| 🗂️ **Automatic Game Detection** | Find and organize titles from Steam, Epic Games, GOG, Xbox Game Pass, and manually selected folders. |
+| 🖥️ **Emulator Compatibility** | Configure supported emulators and apply compatible rendering components to selected titles. |
+| 🎛️ **In-Game Configuration Panel** | Access supported neural rendering controls while playing and adjust available parameters through an overlay. |
+| 🔄 **Backup and Restoration** | Preserve original game files, review installation history, and restore previous configurations when necessary. |
+| 🔍 **Library Search and Filters** | Sort games by store, graphics API, DLSS status, installed components, and other available properties. |
+| 🧩 **Custom Add-ons** | Manage additional rendering components and optional integrations from the application interface. |
+| 📊 **Diagnostic Information** | Review installation records and collect technical logs to help investigate compatibility problems. |
+| 🎨 **Flexible Interface** | Organize the game library with different layouts, artwork, themes, and adjustable application settings. |
+
+---
+
+## 💻 System Requirements
+
+| Component | Recommended Specifications |
+|---|---|
+| Operating System | Windows 10 (64-bit) or Windows 11 |
+| Processor | Intel Core i5 / AMD Ryzen 5 or equivalent |
+| RAM | 8 GB minimum, 16 GB recommended |
+| Storage | 1 GB of available disk space |
+| Graphics | Compatible NVIDIA GeForce GPU |
+| GPU Compatibility | Depends on the selected installation method and rendering components |
+| Graphics API | DirectX 9, DirectX 11, DirectX 12, Vulkan, and OpenGL support varies by route |
+| Internet | Required for downloading optional components and updates |
+
+---
+
+## Additional Information for Windows Users
+
+DLSS 5 Swapper brings several game rendering management tools together in one application. Its library detection, installation options, backup system, and configuration controls help reduce the amount of manual work involved in modifying supported game installations.
+
+The available functionality depends on the selected integration route, graphics hardware, game engine, and rendering API. Some features may require additional components, while certain games or emulators may need individual configuration adjustments.
+
+Before applying changes, it is recommended to keep original game files backed up and check compatibility with existing modifications. Restoring the original files is especially important when troubleshooting unexpected behavior or preparing games that use anti-cheat systems. Compatibility and performance improvements are not guaranteed for every title.
+
+---
+
+## 🏷️ Tags
+
+dlss 5 swapper • DLSS 5 manager • NVIDIA neural rendering • DLSS integration tool • game graphics optimization • PC gaming utilities • neural rendering software • DLSS game compatibility • graphics enhancement tools • game file manager • frame generation technology • emulator graphics support • DirectX rendering tools • Vulkan graphics support • gaming performance utilities • DLSS configuration • Windows gaming software • GPU rendering technology • game optimization application • PC graphics utilities
